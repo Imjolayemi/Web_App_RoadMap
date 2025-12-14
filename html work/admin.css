@@ -1,0 +1,84 @@
+#mainDiv{
+    border: 1px solid #d2d2d2;
+    height: 650px;
+    width: 500px;
+    margin-top: 100px;
+    margin-left: 100px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    /* padding: 20px; */
+}
+
+#headerDiv{
+    /* border: 1px solid; */
+    border-radius: 20px 20px 0px 0px;
+    background-color: #3ca22a;
+    font-family: "Google Sans Flex", -apple-system, BlinkMacSystemFont, sans-serif;
+    /* color: rgb(211, 227, 253); */
+}
+
+form{
+    /* border: 1px solid; */
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-family: "Google Sans Flex", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+#signupDiv{
+    /* border: 1px solid; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+
+h2{
+   
+    /* background-color: #57b846; */
+    color: #e3fbe2;
+    text-align: center;
+    height: 50px;
+    padding-top: 30px;
+}
+
+h3{
+    margin-bottom: -1px;
+    color: #a7a6a6;
+}
+
+input{
+    margin-top: 20px;
+    border-radius: 20px;
+    height: 50px;
+    padding: 20px;
+    border-style: none;
+    background-color: #d2d2d2;
+}
+
+#fgtlink{
+    margin: 10px 0px 20px 180px;
+    color: #3ca22a;
+    text-decoration: none;
+}
+
+#signinBtn{
+    background-color: #3ca22a;
+    height: 50px;
+    border-radius: 20px;
+    color: white;
+    border-style: none;
+}
+
+#signupBtn{
+    color: #3ca22a;
+    height: 50px;
+    border-style: none;
+    background-color: white;
+}
+
+#forgot{
+    color: #a7a6a6;
+}
